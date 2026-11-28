@@ -1,0 +1,6 @@
+{
+  "name": "CognitoMentor",
+  "description": "An adaptive AI Personalized Learning Mentor powered by Socratic reasoning and live cognitive profiling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
